@@ -1,10 +1,4 @@
-<table width="100%">
-<tr>
-<td align="left" width="20%"><img src="./assets/batman.gif" width="80" alt="Animated Batman emblem"></td>
-<td align="center" width="60%"><strong>CHAMAN VASHISHTH</strong><br><sub>GOTHAM TERMINAL · SECTOR 33</sub></td>
-<td align="right" width="20%"><img src="./assets/redbull.jpg" width="52" alt="Red Bull Formula 1 car, number 33"></td>
-</tr>
-</table>
+<p align="left"><img src="./assets/batman-wordmark.svg" width="62" alt="Batman"></p>
 
 <img src="./assets/terminal-hero.svg" width="100%" alt="PowerShell terminal: Chaman Vashishth, data engineering, analytics, applied AI, featured projects and availability">
 
@@ -45,4 +39,4 @@ Turning raw data into useful insights, understanding systems from first principl
 
 Open to remote internships, part-time opportunities and collaborations in data engineering, analytics and applied AI.
 
-`PS > _`
+<img src="./assets/prompt.svg" width="100" alt="PowerShell prompt">
