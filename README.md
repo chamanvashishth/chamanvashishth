@@ -1,42 +1,17 @@
-<p align="left"><img src="./assets/batman-wordmark.svg" width="62" alt="Batman"></p>
+# Chaman Vashishth
 
-<img src="./assets/terminal-hero.svg" width="100%" alt="PowerShell terminal: Chaman Vashishth, data engineering, analytics, applied AI, featured projects and availability">
-
-[`site`](https://chamanvashishth.github.io/) · [`linkedin`](https://www.linkedin.com/in/chamanvashishth/) · [`kaggle`](https://www.kaggle.com/chamanvashishth) · [`leetcode`](https://leetcode.com/u/vashishthchaman) · [`activity`](https://github.com/chamanvashishth?tab=overview)
-
----
-
-### Who am I?
-
-I'm a second-year undergraduate at Dayalbagh Educational Institution, India. I work with Python and SQL, building projects at the intersection of data engineering, analytics and applied AI.
+I'm a second-year undergraduate interested in data engineering, data analytics and applied AI. I enjoy building data pipelines, exploring datasets and understanding how systems work.
 
 ### Tech stack
 
-<img src="./assets/stack-labels.svg" width="100%" alt="Python, SQL, DuckDB, dbt, Pandas, NumPy, Streamlit, TensorFlow, scikit-learn, Git, GitHub Actions, pytest">
+`Python` `SQL` `DuckDB` `dbt` `Pandas` `NumPy` `Streamlit` `scikit-learn` `TensorFlow` `Git` `pytest` `GitHub Actions`
 
-### Project garage
+### Projects
 
-| Sector | Project | Focus |
-| :--- | :--- | :--- |
-| 01 | [RevenueFlow Lite](https://github.com/chamanvashishth/RevenueFlow-lite) | SaaS revenue warehouse, subscription history and MRR analytics |
-| 02 | [Ecommerce Profit Pipeline](https://github.com/chamanvashishth/Ecommerce-Profit-Pipeline) | Ecommerce data transformations and profitability analysis |
-| 03 | [ARIA](https://github.com/chamanvashishth/ARIA) | Local-first AI architecture experiments |
-| 04 | [D.S.Algo](https://github.com/chamanvashishth/D.S.Algo) | Python algorithms and problem solving |
+- [RevenueFlow Lite](https://github.com/chamanvashishth/RevenueFlow-lite) · SaaS revenue analytics and data warehousing.
+- [Ecommerce Profit Pipeline](https://github.com/chamanvashishth/Ecommerce-Profit-Pipeline) · Ecommerce profitability analysis.
+- [ARIA](https://github.com/chamanvashishth/ARIA) · Experimental local-first AI architecture.
 
-### What I'm interested in
+Open to remote internships, part-time roles and open-source collaboration.
 
-Data modeling, reliable pipelines, business intelligence, machine learning and open-source software.
-
-### What I love doing
-
-Turning raw data into useful insights, understanding systems from first principles, debugging difficult problems and building projects that solve something real.
-
-### Open source
-
-[ML-CaPsule](https://github.com/chamanvashishth/ML-CaPsule) · [GSoC Org Finder](https://github.com/chamanvashishth/GSoC-Org-Finder-) · [Student Notes App](https://github.com/chamanvashishth/student-notes-app)
-
-### Next sector
-
-Open to remote internships, part-time opportunities and collaborations in data engineering, analytics and applied AI.
-
-<img src="./assets/prompt.svg" width="100" alt="PowerShell prompt">
+[Portfolio](https://chamanvashishth.github.io/) · [LinkedIn](https://www.linkedin.com/in/chamanvashishth/) · [Kaggle](https://www.kaggle.com/chamanvashishth) · [LeetCode](https://leetcode.com/u/vashishthchaman)
