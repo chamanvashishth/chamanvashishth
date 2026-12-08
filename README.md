@@ -1,124 +1,48 @@
-# Chaman Vashishth
+<table width="100%">
+<tr>
+<td align="left" width="20%"><img src="./assets/batman.gif" width="80" alt="Animated Batman emblem"></td>
+<td align="center" width="60%"><strong>CHAMAN VASHISHTH</strong><br><sub>GOTHAM TERMINAL · SECTOR 33</sub></td>
+<td align="right" width="20%"><img src="./assets/redbull.jpg" width="52" alt="Red Bull Formula 1 car, number 33"></td>
+</tr>
+</table>
 
-```text
-Microsoft Windows [Developer Workspace]
-GOTHAM TERMINAL :: NIGHT SESSION
+<img src="./assets/terminal-hero.svg" width="100%" alt="PowerShell terminal: Chaman Vashishth, data engineering, analytics, applied AI, featured projects and availability">
 
-             .                 .
-            /|                 |\
-       ____/ |__    /\    __| \____
-      /         \__/  \__/         \
-      \__                         __/
-         \___    __    __    ____/
-             \__/  \__/  \__/
+[`site`](https://chamanvashishth.github.io/) · [`linkedin`](https://www.linkedin.com/in/chamanvashishth/) · [`kaggle`](https://www.kaggle.com/chamanvashishth) · [`leetcode`](https://leetcode.com/u/vashishthchaman) · [`activity`](https://github.com/chamanvashishth?tab=overview)
 
-C:\Users\chaman> whoami
-Chaman Vashishth
-Data Engineering | Data Analytics | Applied AI
+---
 
-C:\Users\chaman> status
-[READY] Open to remote internships and part-time roles
-[READY] Open-source collaboration
-```
+### Who am I?
 
-[Portfolio](https://chamanvashishth.github.io/) · [LinkedIn](https://www.linkedin.com/in/chamanvashishth/) · [Kaggle](https://www.kaggle.com/chamanvashishth) · [LeetCode](https://leetcode.com/u/vashishthchaman)
+I'm a second-year undergraduate at Dayalbagh Educational Institution, India. I work with Python and SQL, building projects at the intersection of data engineering, analytics and applied AI.
 
-## `> whoami`
+### Tech stack
 
-I'm a second-year undergraduate at Dayalbagh Educational Institution, India. I work with Python and SQL and enjoy building data systems that make information useful, reliable and easier to understand.
+<img src="./assets/stack-labels.svg" width="100%" alt="Python, SQL, DuckDB, dbt, Pandas, NumPy, Streamlit, TensorFlow, scikit-learn, Git, GitHub Actions, pytest">
 
-I'm particularly interested in the intersection of data engineering, analytics and artificial intelligence. I enjoy understanding what happens behind the scenes rather than just using tools as black boxes.
+### Project garage
 
-## `> interests --list`
+| Sector | Project | Focus |
+| :--- | :--- | :--- |
+| 01 | [RevenueFlow Lite](https://github.com/chamanvashishth/RevenueFlow-lite) | SaaS revenue warehouse, subscription history and MRR analytics |
+| 02 | [Ecommerce Profit Pipeline](https://github.com/chamanvashishth/Ecommerce-Profit-Pipeline) | Ecommerce data transformations and profitability analysis |
+| 03 | [ARIA](https://github.com/chamanvashishth/ARIA) | Local-first AI architecture experiments |
+| 04 | [D.S.Algo](https://github.com/chamanvashishth/D.S.Algo) | Python algorithms and problem solving |
 
-```text
-[01] Data Engineering       Reliable pipelines and data warehouses
-[02] Data Analytics         Business metrics and decision making
-[03] Applied AI             Machine learning and neural networks
-[04] Open Source            Collaboration and software development
-```
+### What I'm interested in
 
-## `> hobbies --technical`
+Data modeling, reliable pipelines, business intelligence, machine learning and open-source software.
 
-- Building end-to-end data pipelines from raw datasets.
-- Exploring business problems through data and SQL.
-- Implementing algorithms and machine learning concepts from scratch.
-- Debugging systems and contributing to open-source projects.
+### What I love doing
 
-## `> techstack --all`
+Turning raw data into useful insights, understanding systems from first principles, debugging difficult problems and building projects that solve something real.
 
-| Module | Technologies |
-| :--- | :--- |
-| Programming | Python · SQL |
-| Data Engineering | DuckDB · dbt |
-| Data Analysis | Pandas · NumPy |
-| Visualization | Streamlit |
-| Machine Learning | TensorFlow · scikit-learn |
-| Testing and Automation | pytest · GitHub Actions |
-| Version Control | Git · GitHub |
-
-## `> projects --featured`
-
-```text
-F1 ENGINEERING GARAGE
-========================================
-SECTOR 01   DATA ENGINEERING
-SECTOR 02   BUSINESS ANALYTICS
-SECTOR 03   ARTIFICIAL INTELLIGENCE
-SECTOR 04   ALGORITHMS
-========================================
-```
-
-| Repository | Engineering focus |
-| :--- | :--- |
-| [RevenueFlow Lite](https://github.com/chamanvashishth/RevenueFlow-lite) | SaaS revenue warehouse, subscription history, incremental ingestion and MRR analytics. |
-| [Ecommerce Profit Pipeline](https://github.com/chamanvashishth/Ecommerce-Profit-Pipeline) | Ecommerce data transformation and profitability analysis using the Olist dataset. |
-| [ARIA](https://github.com/chamanvashishth/ARIA) | Experimental local-first AI architecture exploring autodiff, tokenization and neural networks. |
-| [D.S.Algo](https://github.com/chamanvashishth/D.S.Algo) | Algorithmic problem solving and Python implementations. |
-
-## `> pipeline --trace`
-
-```text
- RAW DATA
-    |
-    v
- INGESTION
-    |
-    v
- VALIDATION -----> QUARANTINE
-    |
-    v
- TRANSFORMATION
-    |
-    v
- DATA WAREHOUSE
-    |
-    v
- ANALYTICS & DASHBOARDS
-```
-
-## `> opensource --history`
-
-Repositories I've worked with or contributed to:
+### Open source
 
 [ML-CaPsule](https://github.com/chamanvashishth/ML-CaPsule) · [GSoC Org Finder](https://github.com/chamanvashishth/GSoC-Org-Finder-) · [Student Notes App](https://github.com/chamanvashishth/student-notes-app)
 
-## `> telemetry --live`
+### Next sector
 
-View my actual activity on GitHub:
+Open to remote internships, part-time opportunities and collaborations in data engineering, analytics and applied AI.
 
-[Contribution history](https://github.com/chamanvashishth?tab=overview) · [All repositories](https://github.com/chamanvashishth?tab=repositories)
-
-## `> next --sector`
-
-Currently exploring dimensional modeling, data quality, incremental pipelines and practical machine learning.
-
-I'm open to remote internships, part-time opportunities and collaborations in data analytics, data engineering and applied AI.
-
-```text
-C:\Users\chaman> echo %ENGINEERING_PHILOSOPHY%
-
-Precision over noise. Curiosity over comfort.
-
-C:\Users\chaman> _
-```
+`PS > _`
